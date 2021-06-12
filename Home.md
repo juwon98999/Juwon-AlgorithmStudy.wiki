@@ -2,4 +2,4 @@
 * 6.04 Linked List - Bubble Sort
 * 6.05 Linked List - Insertion Sort
 * 6.06 Linked List - Binary Tree Sort
-* 6.07 Linked List - heap Sort ~ 6.10일 진행중)
+* 6.07 Linked List - heap Sort ~ 6.13일 진행중)
