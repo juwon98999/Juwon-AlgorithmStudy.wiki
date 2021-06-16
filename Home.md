@@ -3,4 +3,5 @@
 * 6.05 Linked List - Insertion Sort
 * 6.06 Linked List - Binary Tree Sort
 * 6.07 ~ 6.13 Linked List - heap Sort
-* 6.13 ~ 진행중 C# Linked List - Bubble Sort
+* 6.13 Visual Studio Code C# 환경 구축
+* 6.14 ~ 진행중 C# Linked List - Bubble Sort
